@@ -8,6 +8,13 @@
 </template>
 
 <script setup>
-
+import {ref} from 'vue'
+const podaci = []
+const ime = data.ime.value()
+const prezime = data.prezime.value()
+function spremi(){ 
+  podaci.append(ime+prezime)
+  console.log(`Podaci su spremljeni`)
+}
 
 </script>

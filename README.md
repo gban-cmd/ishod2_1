@@ -19,3 +19,7 @@ u rested link je http://127.0.0.1:3000/korisnik, izabrana je metoda POST, te u J
 
 cd ..
 git add .
+git commit -m "komit bez funkcije"
+git push
+cd Frontend/
+cd quasar-project/
